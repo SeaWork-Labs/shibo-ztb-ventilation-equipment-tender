@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="976">
+      <stop offset="0" stop-color="#16212C"/>
+      <stop offset="1" stop-color="#2F4C61"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#5C7C93"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#8FB0C6"/>
+
+  <!-- ground line -->
+  <rect x="196" y="872" width="632" height="20" rx="10" fill="#F2C14E"/>
+
+  <!-- white circular duct fan section -->
+  <circle cx="400" cy="470" r="196" fill="#F5F7FA"/>
+  <circle cx="400" cy="470" r="132" fill="#141E2A"/>
+
+  <!-- golden 5-blade impeller -->
+  <path d="M 354.8 352.4 A 126 126 0 0 1 445.2 352.4 L 416.5 427.1 A 46 46 0 0 0 383.5 427.1 Z" fill="#D4A03C"/>
+  <path d="M 497.9 390.7 A 126 126 0 0 1 525.8 476.6 L 445.9 472.4 A 46 46 0 0 0 435.7 441.1 Z" fill="#D4A03C"/>
+  <path d="M 505.7 538.6 A 126 126 0 0 1 432.6 591.7 L 411.9 514.4 A 46 46 0 0 0 438.6 495.1 Z" fill="#D4A03C"/>
+  <path d="M 367.4 591.7 A 126 126 0 0 1 294.3 538.6 L 361.4 495.1 A 46 46 0 0 0 388.1 514.4 Z" fill="#D4A03C"/>
+  <path d="M 274.2 476.6 A 126 126 0 0 1 302.1 390.7 L 364.3 441.1 A 46 46 0 0 0 354.1 472.4 Z" fill="#D4A03C"/>
+  <circle cx="400" cy="470" r="40" fill="#D4A03C"/>
+  <circle cx="400" cy="470" r="26" fill="#B08028"/>
+
+  <!-- golden airflow arcs (flow out of the duct) -->
+  <path d="M 700 380 Q 780 358 848 392" fill="none" stroke="#D4A03C" stroke-width="22" stroke-linecap="round"/>
+  <path d="M 706 502 Q 776 484 840 510" fill="none" stroke="#D4A03C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M 712 618 Q 768 606 818 626" fill="none" stroke="#D4A03C" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="846" cy="404" r="15" fill="#D4A03C"/>
+  <circle cx="834" cy="534" r="13" fill="#D4A03C"/>
+</svg>
